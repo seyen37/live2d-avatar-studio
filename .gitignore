@@ -9,3 +9,8 @@ third_party_private/
 node_modules/
 dist/
 .DS_Store
+# 角色圖與上游工作台（由腳本產生，不進 repo）
+pack/
+studio/
+__pycache__/
+*.mp4

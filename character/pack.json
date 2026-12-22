@@ -1,0 +1,70 @@
+{
+  "schema": 1,
+  "id": "teacher04",
+  "order": 0,
+  "accent": "#7A2233",
+  "assetBase": "./characters/teacher04",
+  "rig": "rig.json",
+  "avatar": { "candidates": ["avatar.png"], "badgeStyle": "portrait" },
+  "render": { "bangsShadow": { "alpha": 0, "offsetY": 0 }, "lashBend": true },
+  "license": "All Rights Reserved",
+  "expressions": [
+    {
+      "id": "point",
+      "name": "Point",
+      "nameZh": "指黑板",
+      "accent": "#2E66E5",
+      "description": "右手指向斜上方",
+      "keywords": "指 黑板 point",
+      "params": { "ParamMouthForm": 0.4 },
+      "partVisibility": { "arm_R": false, "arm_R_point": true }
+    },
+    {
+      "id": "palm",
+      "name": "Explain",
+      "nameZh": "攤手講解",
+      "accent": "#3B8F6B",
+      "description": "右手掌心朝上",
+      "keywords": "攤手 講解 palm",
+      "params": { "ParamMouthForm": 0.4 },
+      "partVisibility": { "arm_R": false, "arm_R_palm": true }
+    }
+  ],
+  "i18n": {
+    "zh-TW": {
+      "name": "老師",
+      "studioTitle": "老師 Studio",
+      "tagline": "眼鏡、西裝外套與識別證",
+      "featureHint": "可切換指黑板、攤手講解手勢",
+      "keywords": "老師 教師 眼鏡 西裝 teacher"
+    },
+    "zh-CN": {
+      "name": "老师",
+      "studioTitle": "老师 Studio",
+      "tagline": "眼镜、西装外套与工作证",
+      "featureHint": "可切换指黑板、摊手讲解手势",
+      "keywords": "老师 教师 眼镜 西装 teacher"
+    },
+    "en": {
+      "name": "Teacher",
+      "studioTitle": "Teacher Studio",
+      "tagline": "Glasses, blazer and a name badge",
+      "featureHint": "Switchable pointing and open-palm gestures",
+      "keywords": "teacher glasses blazer badge"
+    },
+    "ja": {
+      "name": "先生",
+      "studioTitle": "先生 Studio",
+      "tagline": "メガネとジャケット、名札",
+      "featureHint": "指さし・手のひらのポーズを切り替え",
+      "keywords": "先生 教師 メガネ ジャケット teacher"
+    },
+    "ko": {
+      "name": "선생님",
+      "studioTitle": "선생님 Studio",
+      "tagline": "안경과 재킷, 이름표",
+      "featureHint": "가리키기와 손바닥 제스처 전환",
+      "keywords": "선생님 교사 안경 재킷 teacher"
+    }
+  }
+}
