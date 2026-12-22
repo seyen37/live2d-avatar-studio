@@ -1,0 +1,11 @@
+{
+  "schema": 2,
+  "modelName": "teacher04",
+  "version": "1.0.0",
+  "headPivot": [438, 350],
+  "neckPivot": [438, 385],
+  "eyeLCenter": [475, 228],
+  "eyeRCenter": [398.25, 228.25],
+  "mouthCenter": [438, 306.5],
+  "bust": false
+}
